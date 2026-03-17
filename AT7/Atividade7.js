@@ -338,6 +338,34 @@ while(true){
     }
 }
 
+/* Que o original seja igual ao invertido, talvez é oque eu entendi.
+let letra = prompt("Digite a letra ou nome:");
+let letrainvertida = letra.replace(/\s/g," ");
+let i;
+
+for( i = letra.length - 1; i >= 0; i--){
+    if(letra === letrainvertida){
+        console.log("É um palíndromos sei la oque.");
+    } else {
+        console.log("Errado.")
+    }
+}
+
+Revisada:
+const palavra = ~~~
+let palavrainverter = '';
+
+for(i = palavra.lengh-1; i >= 0; i--){
+    if(palavra[1]!== " "){
+        palavrainverter += palavra[i]
+    }
+}
+if(palavra.replace(/\s/g,'') === palavra){
+    ~~~
+} else{
+    ~~~
+}
+
 Produto objeto
 */
 
